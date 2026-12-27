@@ -1,0 +1,2 @@
+# Network, publisher ID, relationship
+applovin.com, PASTE_APPLOVIN_PUBLISHER_ID, DIRECT

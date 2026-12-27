@@ -1,0 +1,12 @@
+{
+  "glassSpendingOn": true,
+  "packsOn": true,
+  "bundlesOn": true,
+  "jarOn": true,
+  "offersOn": true,
+  "eventTrackOn": true,
+  "hidden": [
+    "currency_6"
+  ],
+  "offersOff": []
+}

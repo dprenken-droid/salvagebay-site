@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "id": "test_always_on_off",
+      "name": "Test event (edit the dates to try it)",
+      "startUtc": "2020-01-01T00:00:00Z",
+      "endUtc": "2020-01-02T00:00:00Z",
+      "region": 0,
+      "cashMultiplier": 1.5,
+      "rareSpawnBoost": 2.0,
+      "message": "Test Tide: rare finds x2!"
+    },
+    {
+      "id": "tides_shells_2027_03",
+      "name": "Treasure Tides: Shell Rush",
+      "startUtc": "2027-03-13T00:00:00Z",
+      "endUtc": "2027-03-15T00:00:00Z",
+      "region": 1,
+      "cashMultiplier": 1.25,
+      "rareSpawnBoost": 2.0,
+      "message": "Treasure Tides! Rare shells are washing into Driftwood Cove."
+    },
+    {
+      "id": "tides_pirate_gold_2027_03",
+      "name": "Treasure Tides: Pirate Gold",
+      "startUtc": "2027-03-27T00:00:00Z",
+      "endUtc": "2027-03-29T00:00:00Z",
+      "region": 3,
+      "cashMultiplier": 1.5,
+      "rareSpawnBoost": 1.5,
+      "message": "Treasure Tides! Pirate gold is surfacing in the Galleon Graveyard."
+    },
+    {
+      "id": "week_pirate_2027_03",
+      "name": "Pirate Week",
+      "theme": "pirate",
+      "startUtc": "2027-03-17T00:00:00Z",
+      "endUtc": "2027-03-24T00:00:00Z"
+    },
+    {
+      "id": "week_glow_2027_04",
+      "name": "Deep Glow Festival",
+      "theme": "glow",
+      "startUtc": "2027-04-14T00:00:00Z",
+      "endUtc": "2027-04-21T00:00:00Z"
+    },
+    {
+      "id": "week_gala_2027_05",
+      "name": "Sunken Gala",
+      "theme": "gala",
+      "startUtc": "2027-05-12T00:00:00Z",
+      "endUtc": "2027-05-19T00:00:00Z"
+    },
+    {
+      "id": "week_carnival_2027_06",
+      "name": "Coral Carnival",
+      "theme": "carnival",
+      "startUtc": "2027-06-16T00:00:00Z",
+      "endUtc": "2027-06-23T00:00:00Z"
+    },
+    {
+      "id": "week_pirate_2027_07",
+      "name": "Pirate Week",
+      "theme": "pirate",
+      "startUtc": "2027-07-14T00:00:00Z",
+      "endUtc": "2027-07-21T00:00:00Z"
+    },
+    {
+      "id": "week_glow_2027_08",
+      "name": "Deep Glow Festival",
+      "theme": "glow",
+      "startUtc": "2027-08-11T00:00:00Z",
+      "endUtc": "2027-08-18T00:00:00Z"
+    },
+    {
+      "id": "week_gala_2027_09",
+      "name": "Sunken Gala",
+      "theme": "gala",
+      "startUtc": "2027-09-15T00:00:00Z",
+      "endUtc": "2027-09-22T00:00:00Z"
+    },
+    {
+      "id": "week_carnival_2027_10",
+      "name": "Coral Carnival",
+      "theme": "carnival",
+      "startUtc": "2027-10-13T00:00:00Z",
+      "endUtc": "2027-10-20T00:00:00Z"
+    },
+    {
+      "id": "week_pirate_2027_11",
+      "name": "Pirate Week",
+      "theme": "pirate",
+      "startUtc": "2027-11-10T00:00:00Z",
+      "endUtc": "2027-11-17T00:00:00Z"
+    },
+    {
+      "id": "week_winter_2027_12",
+      "name": "Winter Wreck",
+      "theme": "winter",
+      "startUtc": "2027-12-15T00:00:00Z",
+      "endUtc": "2027-12-22T00:00:00Z"
+    }
+  ]
+}
