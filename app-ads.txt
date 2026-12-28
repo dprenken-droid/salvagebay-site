@@ -1,2 +1,8 @@
-# Network, publisher ID, relationship
-applovin.com, PASTE_APPLOVIN_PUBLISHER_ID, DIRECT
+# Who may sell ads in Salvage Bay. Where to copy each part: Docs/AdSetup.md in the game's project, part 6.
+ownerdomain=salvagebay.app
+
+# Google AdMob (one line)
+# PASTE_GOOGLE_LINE_HERE   it looks like: google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Unity Ads and ironSource (the full list from Unity's dashboard)
+# PASTE_UNITY_AND_IRONSOURCE_LINES_HERE
